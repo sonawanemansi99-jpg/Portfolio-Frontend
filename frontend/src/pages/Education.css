@@ -1,0 +1,158 @@
+.education{
+    padding:40px 8% 80px;
+    min-height:100vh;
+}
+.education h2{
+    text-align:center;
+    font-size:42px;
+    color:white;
+    margin-bottom:10px;
+}
+
+.education-subtitle{
+    text-align:center;
+    color:var(--paragraph-color);
+    font-size:20px;
+    margin-bottom:45px;
+}
+
+.timeline {
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        var(--primary-color),
+        transparent
+    );
+    transform: translateX(-50%);
+}
+
+.education-card {
+    width: 42%;
+    background: #12373c;
+    border-radius: 18px;
+    padding: 28px;
+    position: relative;
+    margin-bottom: 70px;
+    transition: .4s;
+    overflow: visible;
+}
+
+.education-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 30px rgba(0,209,209,.35);
+}
+
+.education-card.left {
+    margin-right: auto;
+}
+
+.education-card.right {
+    margin-left: auto;
+}
+
+.dot{
+    width:14px;
+    height:14px;
+    background:var(--primary-color);
+    border-radius:50%;
+    position:absolute;
+    top:34px;
+    box-shadow:0 0 18px var(--primary-color);
+    animation:pulse 2s infinite;
+}
+
+.right .dot {
+    left: -48px;
+}
+
+.left .dot {
+    right: -48px;
+}
+
+.year{
+    display:inline-block;
+    padding:5px 14px;
+    border-radius:30px;
+    background:rgba(0,209,209,.12);
+    color:var(--primary-color);
+    font-size:13px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.education-card h3{
+    font-size:26px;
+    margin-bottom:12px;
+}
+
+.education-card p{
+    font-size:16px;
+    line-height:1.7;
+}
+
+.education-card h4{
+    font-size:20px;
+    margin-top:15px;
+    color:var(--primary-color);
+}
+
+@keyframes pulse {
+
+    0%{
+        transform:scale(1);
+        box-shadow:0 0 10px var(--primary-color);
+    }
+
+    50%{
+        transform:scale(1.4);
+        box-shadow:0 0 25px var(--primary-color);
+    }
+
+    100%{
+        transform:scale(1);
+        box-shadow:0 0 10px var(--primary-color);
+    }
+}
+
+@media(max-width:768px){
+
+.timeline::before{
+left:20px;
+}
+
+.education-card{
+    width:42%;
+    background:#12373c;
+    padding:25px;
+    border-radius:15px;
+    position:relative;
+    margin-bottom:60px;
+    color:white;
+    transition:.4s;
+    overflow:visible;
+}
+
+.education-card.left,
+.education-card.right{
+margin-left:40px;
+}
+
+.left .dot,
+.right .dot{
+left:-32px;
+right:auto;
+}
+
+}

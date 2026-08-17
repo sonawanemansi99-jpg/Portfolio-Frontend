@@ -1,0 +1,60 @@
+.about{
+    padding:120px 0;
+}
+
+.section-title{
+    text-align:center;
+    font-size:42px;
+    color:white;
+    margin-bottom:25px;
+}
+
+.about-text{
+    max-width:750px;
+    margin:0 auto 60px;
+    text-align:center;
+    color:var(--paragraph-color);
+    line-height:1.8;
+    font-size:18px;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.about-card{
+    background:rgba(255,255,255,.05);
+    border:1px solid rgba(255,255,255,.08);
+    border-radius:16px;
+    padding:35px;
+    text-align:center;
+    transition:.4s;
+    backdrop-filter:blur(10px);
+}
+
+.about-card svg{
+    font-size:42px;
+    color:var(--primary-color);
+    margin-bottom:20px;
+}
+
+.about-card h3{
+    color:white;
+    margin-bottom:15px;
+}
+
+.about-card p{
+    color:var(--paragraph-color);
+    line-height:1.6;
+}
+
+.about-card:hover{
+    transform:translateY(-10px);
+    border-color:var(--primary-color);
+    box-shadow:0 15px 40px rgba(0,209,209,.15);
+}
+.about-card{
+    text-decoration:none;
+}

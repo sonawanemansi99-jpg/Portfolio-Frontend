@@ -1,0 +1,16 @@
+:root {
+  --primary-color: #00D1D1;
+  --secondary-color: #0B2E33;
+  --background-color: #071E22;
+  --card-color: #10363D;
+
+  --text-color: #FFFFFF;
+  --paragraph-color: #C8D7D7;
+
+  --border-color: rgba(255, 255, 255, 0.1);
+
+  --container-width: 1200px;
+
+  --transition: 0.3s ease;
+  --border-radius: 12px;
+}

@@ -1,0 +1,132 @@
+.problem-solving{
+    min-height:100vh;
+    padding:70px 8%;
+}
+
+.problem-solving h2{
+    text-align:center;
+    font-size:48px;
+    color:#fff;
+    margin-bottom:8px;
+}
+
+.problem-subtitle{
+    text-align:center;
+    color:#cfcfcf;
+    font-size:18px;
+    margin-bottom:45px;
+}
+
+.leetcode-card{
+    max-width:1050px;
+    margin:auto;
+    background:#12373c;
+    border-radius:22px;
+    padding:45px;
+    border:1px solid rgba(0,209,209,.15);
+    transition:.4s;
+}
+
+.leetcode-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,209,209,.25);
+}
+
+.leetcode-card h3{
+    color:#fff;
+    font-size:34px;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.stats{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+}
+
+.stat-box{
+    background:#0f2e33;
+    border-radius:18px;
+    padding:30px 20px;
+    text-align:center;
+    transition:.3s;
+}
+
+.stat-box:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 25px rgba(0,209,209,.25);
+}
+
+.icon{
+    font-size:38px;
+    color:#00D1D1;
+    margin-bottom:15px;
+}
+
+.stat-box h4{
+    color:white;
+    font-size:34px;
+    margin-bottom:8px;
+}
+
+.stat-box p{
+    color:#cfcfcf;
+    font-size:16px;
+}
+
+.quote{
+    margin-top:45px;
+    text-align:center;
+}
+
+.quote p{
+    color:#d8d8d8;
+    line-height:1.8;
+    font-size:17px;
+    max-width:800px;
+    margin:auto;
+}
+
+.leetcode-btn{
+    display:block;
+    width:250px;
+    margin:40px auto 0;
+    text-align:center;
+    text-decoration:none;
+    padding:14px 28px;
+    border:2px solid #00D1D1;
+    color:#00D1D1;
+    border-radius:10px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.leetcode-btn:hover{
+    background:#00D1D1;
+    color:#081b1d;
+}
+
+@media(max-width:900px){
+
+.stats{
+    grid-template-columns:repeat(2,1fr);
+}
+
+}
+
+@media(max-width:600px){
+
+.stats{
+    grid-template-columns:1fr;
+}
+
+.problem-solving h2{
+    font-size:38px;
+}
+
+.leetcode-card{
+    padding:30px;
+}
+
+}

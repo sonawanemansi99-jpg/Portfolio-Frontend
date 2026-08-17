@@ -1,0 +1,17 @@
+@import "./variables.css";
+@import "./reset.css";
+
+body {
+  background: var(--background-color);
+  color: var(--text-color);
+  font-family: "Poppins", sans-serif;
+}
+
+.container {
+  width: min(90%, var(--container-width));
+  margin: auto;
+}
+
+section {
+  padding: 100px 0;
+}
